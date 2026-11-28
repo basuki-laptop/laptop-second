@@ -30,7 +30,35 @@
                   <a class="link-editorial" href="{{s.url}}">Detail Unit →</a>
                   <a
                     class="btn btn-primary btn-sm"
-                    href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}%0A------%0A{{metadata.url}}{{page.url}}%0ASaya ingin konsultasi mengenai {{s.title}} - {{s.info}}"
+                    href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}
+%0A------%0A
+{{metadata.wa.beli}}%0A {{s.data.title}} {{s.data.info}}%0A
+{{s.data.price}}%0A
+Link URL%3A {{metadata.url}}{{s.url}}
+%0A------%0A
+Metode Pembayaran Kami Via
+%0A------%0A
+{% for a in metadata.wa.pembayaran %}
+{{a.title}}%0A
+{{a.text}}%0A
+{{a.info}}%0A
+{% endfor %}
+{{metadata.wa.closing}}%0A
+%0A------%0A
+Data Pembeli
+%0A------%0A
+Nama %0A
+Alamat%3A %0A
+Kota %3A %0A
+Phone %3A %0A
+Email %3A
+%0A------%0A
+Konfirmasi Pembayaran
+%0A------%0A
+Bank %3A %0A
+Jumlah %3A %0A
+Waktu %3A %0A
+Account Pengirim %3A"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
