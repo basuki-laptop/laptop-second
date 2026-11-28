@@ -70,25 +70,6 @@ _data/
 
 ---
 
-## 🛠️ CMS / Admin
-
-- **Admin:** `/admin/`
-- **Auth:** Netlify Identity + Git Gateway
-- **Config:** `public/admin/config.yml`
-- **Local test:**
-
-  ```bash
-  # terminal 1
-  npm start
-
-  # terminal 2
-  npx decap-server
-  ```
-
-  > Set `local_backend: true` in `config.yml` for local testing.
-
----
-
 ## 📄 License
 
 > **Premium Project — Cloning allowed, RESALE PROHIBITED.**
