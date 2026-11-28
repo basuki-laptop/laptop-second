@@ -1,0 +1,32 @@
+{% if split_article %}
+<section class="section reveal" aria-labelledby="story-heading">
+  <div class="container editorial-split">
+    <div class="editorial-image">
+      <img
+        src="{{ image or metadata.image }}"
+        alt="{{ title }}"
+        loading="eager"
+      />
+    </div>
+    <div>
+      <span class="micro-label">{{ article_info }}</span>
+      <div class="muted">
+        {{ content | safe }}
+      </div>
+    </div>
+  </div>
+</section>
+{% else %}
+<section class="section" aria-labelledby="articles-heading">
+  <div class="container">
+    <img
+        src="{{ image or metadata.image }}"
+        alt="{{ title }}"
+        loading="eager"
+        class="cover"
+      />
+    <span class="micro-label">{{ article_info }}</span>
+    <div class="muted">{{ content | safe }}</div>
+  </div>
+</section>
+{% endif %}

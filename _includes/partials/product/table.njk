@@ -1,0 +1,23 @@
+<div>
+              <span class="micro-label">Spesifikasi Teknis</span>
+              <h2 class="section-heading mb-24" id="specs-heading">
+                Laporan lengkap unit.
+              </h2>
+
+              <div class="data-table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Komponen</th>
+                      <th scope="col">Spesifikasi &amp; Status Lab</th>
+                    </tr>
+                  </thead>
+                  <tbody class="tnum" id="pdp-spec-tbody">
+                    {% for s in spesifikasi.list %}<tr>
+                      <th scope="row">{{s.title}}</th>
+                      <td>{{s.text}}</td>
+                    </tr>{% endfor %}
+                  </tbody>
+                </table>
+              </div>
+</div>

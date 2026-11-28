@@ -1,0 +1,51 @@
+<section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="micro-label micro-label-gold">{{hero.info}}</span>
+            <h1 class="hero-title" id="hero-heading">
+              {{hero.title.line1}} <em>{{hero.title.line2}}</em> {{hero.title.line3}}
+            </h1>
+            <p class="hero-lead">
+              {{hero.text}}
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="{{hero.button.cta1.url}}">{{hero.button.cta1.text}}</a>
+              <a
+                class="btn btn-outline"
+                href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}%0A------%0A{{hero.button.cta2.info}}%0A{{hero.button.cta2.url}}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{hero.button.cta2.text}}
+              </a>
+            </div>
+            <div class="hero-ledger tnum">
+              {% for s in hero.badge %}<div class="hero-ledger-item">
+                <span>{{s.title}}</span>
+                <strong>{{s.info}}</strong>
+              </div>{% endfor %}
+              </div>
+          </div>
+
+          <div class="hero-media-wrap">
+            <a href="{{hero.promosi.url}}"><figure class="hero-media">
+              <img
+                src="{{hero.promosi.image}}"
+                alt="{{hero.promosi.title}}"
+                loading="eager"
+              />
+            </figure></a>
+            <div class="hero-caption-strip">
+              <div>
+                <h2>{{hero.promosi.title}}</h2>
+                <p class="hero-caption-meta tnum">{{hero.promosi.text}}</p>
+                <a href="{{hero.promosi.url}}"><span class="micro-label micro-label-gold">{{hero.promosi.info}} ➡️</span></a>
+              </div>
+              <div class="hero-caption-price tnum">
+                <span class="price-old">{{hero.promosi.price_ori}}</span>
+                <span class="price-now">{{hero.promosi.price}}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>

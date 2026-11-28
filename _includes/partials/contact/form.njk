@@ -1,0 +1,43 @@
+<section class="section" aria-labelledby="contact-form-heading">
+        <div class="container contact-grid">
+          <div>
+            <span class="micro-label">{{form.info}}</span>
+            <h2 class="section-heading mb-28">{{form.title}}</h2>
+
+            {% include "partials/contact/address.njk" %}
+          </div>
+
+          <section class="form-card" aria-labelledby="contact-form-heading">
+            <span class="micro-label">{{wa.info}}</span>
+            <h2 class="serif-title my-form-title" id="contact-form-heading">{{wa.title}}</h2>
+
+            <form class="form-grid" id="wa-contact-form">
+              <div class="field">
+                <label for="contact-name">Nama</label>
+                <input id="contact-name" name="nama" type="text" placeholder="Contoh: Bagas Wiratama" required />
+              </div>
+
+              <div class="field">
+                <label for="contact-interest">Minat Produk & Layanan</label>
+                <select id="contact-interest" name="minat" required>
+                  {% for r in wa.minat %}<option value="{{r.text}}">{{r.text}}</option>{% endfor %}
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="contact-budget">Estimasi Budget</label>
+                <input id="contact-budget" name="budget" type="text" placeholder="Contoh: Rp 10.000.000 – Rp 19.000.000" />
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Pesan &amp; Kebutuhan Spesifik</label>
+                <textarea id="contact-message" name="pesan" placeholder="Sebutkan software utama, preferensi layar, atau kota tujuan pengiriman..."></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Lanjutkan ke WhatsApp</button>
+            </form>
+
+            <div class="form-feedback" id="form-feedback" aria-live="polite" hidden></div>
+          </section>
+        </div>
+      </section>

@@ -1,0 +1,495 @@
+local_backend: true
+backend:
+  name: git-gateway
+  branch: main
+  # name: github
+  # repo: username/laptop-second
+  # branch: main
+
+media_folder: "public/img"
+public_folder: "/img"
+
+show_preview_links: false
+editorial_workflow: false
+site_url: "https://laptop-second.com"
+display_url: "https://laptop-second.com"
+logo_url: "laptop-second-logo.png"
+logo:
+  src: "laptop-second-logo.png"
+  show_in_header: true
+
+collections:
+  - name: "metadata"
+    label: "Metadata Global"
+    files:
+      - name: "metadata"
+        label: "Metadata Global"
+        file: "_data/metadata.json"
+        preview: false
+        editor:
+          preview: false
+        fields:
+          - { label: "Judul Situs", name: "title", widget: "string" }
+          - { label: "URL Situs", name: "url", widget: "string" }
+          - { label: "Bahasa", name: "language", widget: "string" }
+          - { label: "Locale", name: "locale", widget: "string" }
+          - { label: "Foto SEO Meta Tag", name: "image", widget: "image" }
+          - { label: "Deskripsi Situs", name: "description", widget: "text" }
+          - { label: "favicon", name: "favicon", widget: "image" }
+          - label: "WhatsApp"
+            name: "wa"
+            widget: "object"
+            fields:
+              - { label: "Nomor WA", name: "no", widget: "string" }
+              - { label: "Info WA", name: "info", widget: "string" }
+              - { label: "Sapaan", name: "welcome", widget: "text" }
+              - { label: "Label Pelanggan", name: "pelanggan", widget: "string" }
+              - { label: "Label Beli", name: "beli", widget: "string" }
+              - { label: "Tombol Konsultasi", name: "button", widget: "string" }
+          - label: "Navbar"
+            name: "navbar"
+            widget: "object"
+            fields:
+              - { label: "Judul Navbar", name: "title", widget: "string" }
+              - { label: "Tombol Navbar", name: "button", widget: "string" }
+              - label: "Menu Navbar"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Nama Menu", name: "nav", widget: "string" }
+                  - { label: "URL Menu", name: "url", widget: "string" }
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - { label: "Judul Footer", name: "title", widget: "string" }
+              - { label: "Deskripsi Footer", name: "description", widget: "text" }
+              - label: "Sosial Media"
+                name: "social"
+                widget: "list"
+                fields:
+                  - { label: "Nama", name: "nav", widget: "string" }
+                  - { label: "URL", name: "url", widget: "string" }
+              - label: "Menu Footer"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Nama Menu", name: "nav", widget: "string" }
+                  - { label: "URL Menu", name: "url", widget: "string" }
+              - label: "Kontak Footer"
+                name: "contact"
+                widget: "object"
+                fields:
+                  - { label: "Judul Kontak", name: "title", widget: "string" }
+                  - label: "List Kontak"
+                    name: "list"
+                    widget: "list"
+                    fields:
+                      - { label: "Teks", name: "text", widget: "string" }
+          - label: "Copyrights"
+            name: "copyrights"
+            widget: "object"
+            fields:
+              - { label: "Judul", name: "title", widget: "string" }
+              - { label: "Teks", name: "text", widget: "string" }
+          - label: "Kurasi"
+            name: "kurasi"
+            widget: "object"
+            fields:
+              - { label: "Info", name: "info", widget: "string" }
+              - { label: "Judul", name: "title", widget: "string" }
+              - { label: "Deskripsi", name: "description", widget: "text" }
+              - { label: "Teks", name: "text", widget: "text" }
+              - { label: "Blockquote", name: "blockquote", widget: "text" }
+              - label: "List Kurasi"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Judul", name: "title", widget: "string" }
+                  - { label: "Isi", name: "text", widget: "text" }
+          - label: "Transparansi"
+            name: "transparansi"
+            widget: "object"
+            fields:
+              - label: "Komitmen"
+                name: "komitmen"
+                widget: "object"
+                fields:
+                  - { label: "Info", name: "info", widget: "string" }
+                  - { label: "Judul", name: "title", widget: "string" }
+                  - label: "List Komitmen"
+                    name: "list"
+                    widget: "list"
+                    fields:
+                      - { label: "Info", name: "info", widget: "string" }
+                      - { label: "Isi", name: "text", widget: "string" }
+              - label: "Info Data"
+                name: "info_data"
+                widget: "object"
+                fields:
+                  - { label: "Info", name: "info", widget: "string" }
+                  - { label: "Judul", name: "title", widget: "string" }
+                  - { label: "Teks", name: "text", widget: "text" }
+                  - label: "Header Tabel"
+                    name: "table"
+                    widget: "object"
+                    fields:
+                      - { label: "Layanan", name: "layanan", widget: "string" }
+                      - { label: "Indikator", name: "indikator", widget: "string" }
+                      - { label: "Keterangan", name: "keterangan", widget: "string" }
+                  - label: "List Data"
+                    name: "list"
+                    widget: "list"
+                    fields:
+                      - { label: "Layanan", name: "layanan", widget: "string" }
+                      - { label: "Indikator", name: "indikator", widget: "string" }
+                      - { label: "Keterangan", name: "keterangan", widget: "string" }
+          - label: "Author"
+            name: "author"
+            widget: "object"
+            fields:
+              - { label: "Nama", name: "name", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "URL Author", name: "url", widget: "string" }
+
+
+  - name: "index_page"
+    label: "Halaman Beranda"
+    files:
+      - name: "index_page"
+        label: "Beranda"
+        file: "content/index.md"
+        preview: false
+        editor:
+          preview: false
+        fields:
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "description", widget: "text" }
+          - { label: "Foto Hero", name: "image", widget: "image" }
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Info Hero", name: "info", widget: "string" }
+              - label: "Judul Hero 3 Baris"
+                name: "title"
+                widget: "object"
+                fields:
+                  - { label: "Baris 1", name: "line1", widget: "string" }
+                  - { label: "Baris 2", name: "line2", widget: "string" }
+                  - { label: "Baris 3", name: "line3", widget: "string" }
+              - { label: "Teks Hero", name: "text", widget: "text" }
+              - label: "Tombol Hero"
+                name: "button"
+                widget: "object"
+                fields:
+                  - label: "CTA 1"
+                    name: "cta1"
+                    widget: "object"
+                    fields:
+                      - { label: "Teks CTA 1", name: "text", widget: "string" }
+                      - { label: "URL CTA 1", name: "url", widget: "string" }
+                  - label: "CTA 2"
+                    name: "cta2"
+                    widget: "object"
+                    fields:
+                      - { label: "Teks CTA 2", name: "text", widget: "string" }
+                      - { label: "Info CTA 2", name: "info", widget: "string" }
+                      - { label: "URL / Isi Chat CTA 2", name: "url", widget: "string" }
+              - label: "Badge Hero"
+                name: "badge"
+                widget: "list"
+                fields:
+                  - { label: "Judul Badge", name: "title", widget: "string" }
+                  - { label: "Info Badge", name: "info", widget: "string" }
+              - label: "Promosi"
+                name: "promosi"
+                widget: "object"
+                fields:
+                  - { label: "Foto Promosi", name: "image", widget: "image" }
+                  - { label: "Info Promosi", name: "info", widget: "string" }
+                  - { label: "Judul Promosi", name: "title", widget: "string" }
+                  - { label: "Teks Promosi", name: "text", widget: "string" }
+                  - { label: "Harga Coret", name: "price_ori", widget: "string" }
+                  - { label: "Harga Jual", name: "price", widget: "string" }
+                  - { label: "URL Promosi", name: "url", widget: "string" }
+          - label: "Slide"
+            name: "slide"
+            widget: "list"
+            fields:
+              - { label: "Teks Slide", name: "text", widget: "string" }
+          - label: "Intro"
+            name: "intro"
+            widget: "object"
+            fields:
+              - { label: "Info Intro", name: "info", widget: "string" }
+              - { label: "Judul Intro", name: "title", widget: "string" }
+              - { label: "Teks Intro", name: "text", widget: "text" }
+              - label: "List Intro"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Judul", name: "title", widget: "string" }
+                  - { label: "Deskripsi", name: "description", widget: "text" }
+                  - { label: "Info", name: "info", widget: "string" }
+                  - { label: "Class (wide/tall/half)", name: "class", widget: "string" }
+                  - { label: "Foto", name: "image", widget: "image" }
+                  - { label: "URL", name: "url", widget: "string" }
+          - label: "Produk (Section)"
+            name: "produk"
+            widget: "object"
+            fields:
+              - { label: "Judul Section Produk", name: "title", widget: "string" }
+              - { label: "Info Section Produk", name: "info", widget: "string" }
+              - { label: "Tombol Section Produk", name: "button", widget: "string" }
+          - label: "Trust"
+            name: "trust"
+            widget: "object"
+            fields:
+              - { label: "Info Trust", name: "info", widget: "string" }
+              - { label: "Judul Trust", name: "title", widget: "string" }
+              - { label: "Deskripsi Trust", name: "description", widget: "text" }
+              - label: "List Trust"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Nomor", name: "no", widget: "string" }
+                  - { label: "Info", name: "info", widget: "string" }
+                  - { label: "Teks", name: "text", widget: "text" }
+          - label: "Step"
+            name: "step"
+            widget: "object"
+            fields:
+              - { label: "Info Step", name: "info", widget: "string" }
+              - { label: "Judul Step", name: "title", widget: "string" }
+              - { label: "Tombol Step", name: "button", widget: "string" }
+              - { label: "URL Step", name: "url", widget: "string" }
+              - label: "List Step"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Nomor", name: "no", widget: "string" }
+                  - { label: "Judul", name: "title", widget: "string" }
+                  - { label: "Teks", name: "text", widget: "text" }
+          - label: "Testimoni"
+            name: "testi"
+            widget: "object"
+            fields:
+              - { label: "Info Testi", name: "info", widget: "string" }
+              - { label: "Judul Testi", name: "title", widget: "string" }
+              - { label: "Deskripsi Testi", name: "description", widget: "text" }
+              - label: "Badge Testi"
+                name: "badge"
+                widget: "list"
+                fields:
+                  - { label: "Angka", name: "number", widget: "string" }
+                  - { label: "Teks", name: "text", widget: "string" }
+              - label: "List Testi"
+                name: "list"
+                widget: "list"
+                fields:
+                  - { label: "Isi Testi", name: "text", widget: "text" }
+                  - { label: "Nama Client", name: "client", widget: "string" }
+                  - { label: "Perusahaan Client", name: "company", widget: "string" }
+
+  - name: "produk"
+    label: "Produk Artikel"
+    label_singular: "Produk"
+    folder: "content/produk"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    preview: false
+    editor:
+      preview: false
+    fields:
+      - { label: "Judul", name: "title", widget: "string", required: true }
+      - { label: "Deskripsi", name: "description", widget: "text", required: true }
+      - { label: "Tanggal", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Harga", name: "price", widget: "string", hint: "Contoh: Rp.11.450.000" }
+      - { label: "Serial", name: "serial", widget: "string", hint: "LS-2604-X1G11" }
+      - { label: "Foto Utama", name: "image", widget: "image", hint: "Di lenov.md: /img/lenovo-4.webp" }
+      - { label: "Brand", name: "brand", widget: "string" }
+      - { label: "Info Singkat", name: "info", widget: "string", hint: "i7 · 16GB · 512GB" }
+      - { label: "Grade", name: "grade", widget: "select", options: ["A", "A-", "B", "B+"], default: "A" }
+      - label: "Gallery"
+        name: "gallery"
+        widget: "list"
+        hint: "Di lenov.md ada 7 foto: lenovo-1 sampai lenovo-7"
+        fields:
+          - { label: "Foto Gallery", name: "image", widget: "image" }
+          - { label: "Alt / Caption", name: "alt", widget: "string" }
+      - label: "Kondisi"
+        name: "kondisi"
+        widget: "object"
+        fields:
+          - label: "CTA"
+            name: "cta"
+            widget: "object"
+            fields:
+              - { label: "Tombol WA", name: "wa", widget: "string" }
+              - { label: "Tombol Video Call", name: "video_call", widget: "string" }
+          - label: "List Kondisi"
+            name: "list"
+            widget: "list"
+            fields:
+              - { label: "Judul", name: "title", widget: "string", hint: "Bodi / Baterai / SSD / Perawatan LAB / Garansi / Kelengkapan" }
+              - { label: "Isi", name: "text", widget: "text" }
+      - label: "Spesifikasi"
+        name: "spesifikasi"
+        widget: "object"
+        fields:
+          - label: "List Spesifikasi"
+            name: "list"
+            widget: "list"
+            fields:
+              - { label: "Judul", name: "title", widget: "string", hint: "Prosesor / Memori / Penyimpanan / Layar / Baterai / Konektivitas / Sistem Operasi" }
+              - { label: "Isi", name: "text", widget: "text" }
+      - { label: "Tags", name: "tags", widget: "list", hint: "Wajib ada 'katalog' biar next/prev jalan" }
+      - { label: "Isi Artikel", name: "body", widget: "markdown" }
+
+  - name: "page"
+    label: "Static Page"
+    label_singular: "pages"
+    folder: "content/page"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    preview: false
+    editor:
+      preview: false
+    fields:
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "description", widget: "text" }
+          - { label: "Foto Hero", name: "image", widget: "image" }
+          - { label: "Info", name: "info", widget: "string" }
+          - { label: "Article Info", name: "article_info", widget: "string" }
+          - { label: "Tampilkan Transparansi", name: "show_transparansi", widget: "boolean", default: true }
+          - { label: "Split Article", name: "split_article", widget: "boolean", default: true }
+          - { label: "Permalink", name: "permalink", widget: "string", default: "/about/" }
+          - { label: "Isi Halaman", name: "body", widget: "markdown" }
+
+  - name: "produk_page"
+    label: "Halaman Katalog List"
+    files:
+      - name: "produk_page"
+        label: "Halaman Katalog"
+        file: "content/produk.md"
+        preview: false
+        editor:
+          preview: false
+        fields:
+          - { label: "Layout", name: "layout", widget: "string", default: "layouts/katalog.njk" }
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "description", widget: "text" }
+          - { label: "Foto Hero", name: "image", widget: "image" }
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Judul Hero", name: "title", widget: "string" }
+              - { label: "Info Hero", name: "info", widget: "string" }
+              - { label: "Deskripsi Hero", name: "description", widget: "text" }
+
+  - name: "services_page"
+    label: "Halaman Layanan"
+    files:
+      - name: "services_page"
+        label: "Halaman Layanan"
+        file: "content/services.md"
+        preview: false
+        editor:
+          preview: false
+        fields:
+          - { label: "Layout", name: "layout", widget: "string", default: "layouts/services-list.njk" }
+          - { label: "Info", name: "info", widget: "string" }
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "description", widget: "text" }
+          - { label: "Foto Hero", name: "image", widget: "image" }
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Info Hero", name: "info", widget: "string" }
+              - { label: "Judul Hero", name: "title", widget: "string" }
+              - { label: "Deskripsi Hero", name: "description", widget: "text" }
+          - label: "List Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - { label: "Info", name: "info", widget: "string" }
+              - { label: "Foto", name: "image", widget: "image" }
+              - { label: "Judul", name: "title", widget: "string" }
+              - { label: "Teks", name: "text", widget: "text" }
+              - { label: "Tombol", name: "button", widget: "string" }
+
+  - name: "kontak_page"
+    label: "Halaman Kontak"
+    files:
+      - name: "kontak_page"
+        label: "Kontak"
+        file: "content/kontak.md"
+        preview: false
+        editor:
+          preview: false
+        fields:
+          - { label: "Layout", name: "layout", widget: "string", default: "layouts/contact.njk" }
+          - { label: "Judul", name: "title", widget: "string" }
+          - { label: "Deskripsi", name: "description", widget: "text" }
+          - { label: "Foto Hero", name: "image", widget: "image" }
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Judul Hero", name: "title", widget: "string" }
+              - { label: "Info Hero", name: "info", widget: "string" }
+              - { label: "Deskripsi Hero", name: "description", widget: "text" }
+          - label: "Form"
+            name: "form"
+            widget: "object"
+            fields:
+              - { label: "Info Form", name: "info", widget: "string" }
+              - { label: "Judul Form", name: "title", widget: "string" }
+              - label: "Alamat"
+                name: "alamat"
+                widget: "object"
+                fields:
+                  - { label: "Judul Alamat", name: "title", widget: "string" }
+                  - { label: "Teks Alamat", name: "text", widget: "text" }
+              - label: "WA"
+                name: "wa"
+                widget: "object"
+                fields:
+                  - { label: "Judul WA", name: "title", widget: "string" }
+                  - { label: "Teks WA", name: "text", widget: "string" }
+              - label: "Email"
+                name: "email"
+                widget: "object"
+                fields:
+                  - { label: "Judul Email", name: "title", widget: "string" }
+                  - { label: "Teks Email", name: "text", widget: "string" }
+              - label: "Operasional"
+                name: "operasional"
+                widget: "object"
+                fields:
+                  - { label: "Judul Operasional", name: "title", widget: "string" }
+                  - { label: "Teks Operasional", name: "text", widget: "string" }
+              - label: "Pengiriman"
+                name: "pengiriman"
+                widget: "object"
+                fields:
+                  - { label: "Judul Pengiriman", name: "title", widget: "string" }
+                  - { label: "Teks Pengiriman", name: "text", widget: "string" }
+          - label: "WA Form"
+            name: "wa"
+            widget: "object"
+            fields:
+              - { label: "Info WA Form", name: "info", widget: "string" }
+              - { label: "Judul WA Form", name: "title", widget: "string" }
+              - label: "Minat"
+                name: "minat"
+                widget: "list"
+                fields:
+                  - { label: "Teks Minat", name: "text", widget: "string" }

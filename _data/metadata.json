@@ -1,0 +1,214 @@
+{
+  "title": "Laptop Second",
+  "url": "https://laptop-second.com",
+  "language": "id",
+  "locale": "id_ID",
+  "image": "/img/promo-card.avif",
+  "favicon": "/img/favicon.ico",
+  "description": "Pusat nya laptop bekas second terbaik dengan mutu kualtias yang terbaik, second rasa baru hanya di laptop-second.com",
+  "wa": {
+    "no": "6281957028868",
+    "info": "https://laptop-second.com",
+    "welcome": "Hi, Selamat Datang di laptop-second.com",
+    "pelanggan": "Chat dari pelanggan",
+    "beli": "Saya mau beli",
+    "minat": "Saya tertarik",
+    "cek": "Bisakah kita lakukan video call untuk cek unit.",
+    "button": "Saya mau konsultasi mengenai laptop",
+    "closing": "Setelah admin kami cek transaksi sudah berhasil, unit akan kami kirimkan beserta no resi ekspedisi",
+    "pembayaran": [
+      { 
+        "title": "BCA BANK",
+        "text": "0187327013", 
+        "info": "Atas Nama Basuki"
+      },
+      { 
+        "title": "Mandiri BANK",
+        "text": "1410011723950", 
+        "info": "Atas Nama Basuki"
+      }
+    ]
+  },
+  "navbar": {
+    "title": "Laptop Second",
+    "button": "Chat WA",
+    "list": [
+      {
+        "nav": "Beranda",
+        "url": "/"
+      },
+      {
+        "nav": "Tentang",
+        "url": "/about/"
+      },
+      {
+        "nav": "Katalog",
+        "url": "/produk/"
+      },
+      {
+        "nav": "Layanan",
+        "url": "/services/"
+      },
+      {
+        "nav": "Kontak",
+        "url": "/kontak/"
+      }
+    ]
+  },
+  "footer": {
+    "title": "Laptop Second",
+    "description": "Second, tapi terasa baru. Kurasi laptop flagship dengan inspeksi 42 titik, laporan kesehatan jujur, dari Surabaya untuk seluruh Indonesia",
+    "social": [
+      {
+        "nav": "instagram",
+        "url": "https://instagram.com/@user"
+      },
+      {
+        "nav": "Tiktok",
+        "url": "https://tiktok.com/@user"
+      },
+      {
+        "nav": "Youtube",
+        "url": "https://youtube.com/@user"
+      }
+    ],
+    "list": [
+      {
+        "nav": "Beranda",
+        "url": "/"
+      },
+      {
+        "nav": "Tentang",
+        "url": "/about/"
+      },
+      {
+        "nav": "Katalog",
+        "url": "/produk/"
+      },
+      {
+        "nav": "Layanan",
+        "url": "/services/"
+      },
+      {
+        "nav": "Kontak",
+        "url": "/kontak/"
+      }
+    ],
+    "contact": {
+      "title": "Showroom Surabaya",
+      "list": [
+        {
+          "text": "Jl. Raya Darmo Permai Selatan No. 48"
+        },
+        {
+          "text": "Surabaya 60226"
+        },
+        {
+          "text": "WhatsApp: +62 812-3456-7890"
+        },
+        {
+          "text": "Email: laptop-second@gmail.com"
+        },
+        {
+          "text": "Senin – Sabtu · 10.00 – 19.00 WIB"
+        }
+      ]
+    }
+  },
+  "copyrights": {
+    "title": "Laptop Second, Seluruh hak cipta di lindungi",
+    "text": "Pengiriman ke seluruh indonesia"
+  },
+  "kurasi": {
+    "info": "Catatan Kurasi Laboratorium",
+    "title": "Mengapa unit flagship second jauh lebih masuk akal di tahun 2027.",
+    "description": "Ditulis oleh tim inspeksi perangkat keras LAPTOP SECOND Surabaya · Waktu baca 3 menit.",
+    "text": "Di rentang harga belasan juta, pembeli sering dihadapkan pada dilema: membeli laptop konsumen baru dengan bodi plastik dan panel standar, atau memilih perangkat flagship terkurasi yang dibangun untuk daya tahan kelas studio. Ketika sasis aluminium CNC, layar terkalibrasi pabrik, dan arsitektur pendinginan senyap sudah teruji di kelas profesional, usia pakai efektifnya tetap relevan lima hingga tujuh tahun ke depan.",
+    "blockquote": "Sebuah laptop bekas bukan ditentukan oleh tanggal rilisnya, melainkan oleh seberapa disiplin ia dirawat secara termal, elektrikal, dan kosmetik.",
+    "list": [
+      {
+        "title": "01. Kondisi Termal & Akustik Ruang Kerja",
+        "text": "Setiap unit yang masuk ke bengkel Surabaya kami tidak langsung difoto untuk etalase. Modul kipas dibersihkan dengan metode ultrasonik untuk mengangkat debu mikro yang memicu throttling, lalu pasta termal bawaan diganti menggunakan senyawa konduktivitas tinggi. Hasilnya adalah suhu kerja lebih rendah hingga 7°C saat ekspor video 4K atau kompilasi kode berat."
+      },
+      {
+        "title": "02. Transparansi Kesehatan Baterai & SSD",
+        "text": "Kami tidak pernah mereset cycle count atau memanipulasi pembacaan SMART penyimpanan. Persentase baterai yang Anda baca di halaman ini merupakan angka aktual hasil pembacaan diagnostik perangkat lunak dan uji pengosongan daya nyata. Apabila sebuah unit berada di bawah ambang 85%, kami menggantinya dengan sel baterai berkualitas orisinal sebelum dipasarkan."
+      },
+      {
+        "title": "03. Keamanan Transaksi Jarak Jauh",
+        "text": "Lebih dari 65% pembeli kami berasal dari Jakarta, Bandung, Medan, Makassar, dan Bali. Karena itu kami mewajibkan sesi video call langsung untuk mencocokkan nomor seri pada bodi dengan sertifikat QC sebelum pelunasan, lalu mengirimkannya memakai peti kayu berpelindung busa densitas tinggi serta asuransi penuh hingga unit menyala di meja kerja Anda."
+      }
+    ]
+  },
+  "transparansi": {
+    "komitmen": {
+      "info": "Piagam Komitmen",
+      "title": "Empat janji tertulis untuk setiap unit.",
+      "list": [
+        {
+          "info": "01. Garansi Tertulis",
+          "text": "Mesin & Komponen"
+        },
+        {
+          "info": "02. Jaminan Kecocokan",
+          "text": "Live video call whatsapp cek unit"
+        },
+        {
+          "info": "03. Dokumentasi",
+          "text": "Foto Asli & Nomor Seri Tercatat"
+        },
+        {
+          "info": "04. Pengiriman Nasional",
+          "text": "Peti Kayu & Asuransi Penuh"
+        }
+      ]
+    },
+    "info_data": {
+      "info": "Transparansi Data",
+      "title": "Angka yang dapat Anda audit.",
+      "text": "Metrik operasional kami dirangkum dari pengiriman ke 34 provinsi sejak bengkel kurasi Surabaya beroperasi penuh.",
+      "table": {
+        "layanan": "Layanan",
+        "indikator": "Indikator",
+        "keterangan": "Keterangan"
+      },
+      "list": [
+        {
+          "layanan": "Unit Terjual Nasional",
+          "indikator": "120++ Unit",
+          "keterangan": "Pengiriman Surabaya ke seluruh Indonesia"
+        },
+        {
+          "layanan": "Rating Kepuasan Pembeli",
+          "indikator": "4.8 / 5.0",
+          "keterangan": "Ulasan terverifikasi pascapenggunaan"
+        },
+        {
+          "layanan": "Titik Pengujian Lab QC",
+          "indikator": "42 Titik",
+          "keterangan": "Audio, layar, port, baterai, SSD, termal"
+        },
+        {
+          "layanan": "Tingkat Retur Unit",
+          "indikator": "0,8 %",
+          "keterangan": "Mayoritas selesai via kalibrasi jarak jauh"
+        },
+        {
+          "layanan": "Garansi Mesin Tertulis",
+          "indikator": "1 Minggu",
+          "keterangan": "Bergaransi resmi dari kami untuk kepuasan pelanggan"
+        },
+        {
+          "layanan": "Batas Lulus Baterai",
+          "indikator": "≥ 85%",
+          "keterangan": "Unit di bawah ambang diganti baterai baru"
+        }
+      ]
+    }
+  },
+  "author": {
+    "name": "Laptop Second",
+    "email": "laptop-seocnd@gmail.com",
+    "url": "https://laptop-second.com"
+  }
+}

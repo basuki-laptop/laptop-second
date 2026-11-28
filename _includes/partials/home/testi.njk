@@ -1,0 +1,27 @@
+<section class="section editorial-panel reveal" aria-labelledby="proof-heading">
+        <div class="container proof-banner">
+          <div>
+            <span class="micro-label micro-label-gold">{{testi.info}}</span>
+            <h2 class="section-heading" id="proof-heading">{{testi.title}}</h2>
+            <p class="section-sub mt-16">{{testi.description}}</p>
+            <div class="proof-stats tnum">
+              {% for p in testi.badge %}
+              <div>
+                <span class="stat-value">{{p.number}}</span>
+                <span class="stat-label">{{p.text}}</span>
+              </div>
+              {% endfor %}
+            </div>
+            </div>
+          <div class="testimonials-stack">
+            {% for sp in testi.list %}<article class="testimonial-card">
+              <p class="testimonial-quote">
+                “{{sp.text}}”
+              </p>
+              <div class="testimonial-author">
+                <strong>{{sp.client}}</strong> · {{sp.company}}
+              </div>
+            </article>{% endfor %}
+          </div>          
+        </div>
+</section>

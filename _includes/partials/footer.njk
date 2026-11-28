@@ -1,0 +1,33 @@
+<footer class="site-footer slim">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-brand">{{metadata.footer.title}}</h2>
+            <p class="footer-promise">{{metadata.footer.description}}</p>
+            <div class="footer-social">{% for s in metadata.footer.social %}
+              <a href="{{s.url}}" target="_blank" rel="noopener noreferrer">{{s.nav}}</a>
+              {% endfor %}
+            </div>
+          </div>
+
+          <nav aria-label="Navigasi footer">
+            <h3 class="footer-heading">Navigasi</h3>
+            <ul class="footer-list">
+              {% for fn in metadata.footer.list %}<li><a href="{{fn.url}}">{{fn.nav}}</a></li>{% endfor %}
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="footer-heading">{{metadata.footer.contact.title}}</h3>
+            <address class="footer-address">
+              {% for fc in metadata.footer.contact.list %}<span>{{fc.text}}</span>{% endfor %}
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="current-year"></span> {{metadata.copyrights.title}}</span>
+          <span>{{metadata.copyrights.text}}</span>
+        </div>
+      </div>
+    </footer>

@@ -1,0 +1,26 @@
+<address class="contact-address">
+              <div class="contact-item">
+                <span class="micro-label">{{form.alamat.title}}</span>
+                <strong>{{form.alamat.text}}</strong>
+              </div>
+              <div class="contact-item">
+                <span class="micro-label">WhatsApp Resmi</span>
+                <strong>
+                  <a href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}%0A------%0A{{metadata.wa.pelanggan}}%0A{{metadata.wa.button}}" target="_blank" rel="noopener noreferrer">
+                    {{form.wa.text}}
+                  </a>
+                </strong>
+              </div>
+              <div class="contact-item">
+                <span class="micro-label">{{form.email.title}}</span>
+                <strong><a href="mailto:{{form.email.text}}">{{form.email.text}}</a></strong>
+              </div>
+              <div class="contact-item">
+                <span class="micro-label">{{form.operasional.title}}</span>
+                <strong>{{form.operasional.text}}</strong>
+              </div>
+              <div class="contact-item">
+                <span class="micro-label">{{form.pengiriman.title}}</span>
+                <strong>{{form.pengiriman.text}}</strong>
+              </div>
+</address>

@@ -1,0 +1,31 @@
+---
+pagination:
+  data: collections
+  size: 1
+  alias: tag
+  filter:
+    - all
+    - posts
+  addAllPagesToCollections: true
+layout: layouts/base.njk
+eleventyComputed:
+  title: 'Tagged “{{ tag }}”'
+  description: 'Semua produk dengan tag {{ tag }}'
+  info: 'Katalog'
+permalink: /tags/{{ tag | slugify }}/
+---
+<section class="page-hero">
+  <div class="container">
+    <span class="micro-label">{{ info }}</span>
+    <h1 class="page-title">Tagged “{{ tag }}”</h1>
+    <p class="section-sub">{{ description }}</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="services-heading">
+  <div class="container">
+    {% set postslist = collections[ tag ] %}
+    {% include "postslist.njk" %}
+    <p class="muted">See <a href="/tags/">all tags</a>.</p>
+  </div>
+</section>

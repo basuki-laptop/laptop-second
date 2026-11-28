@@ -1,0 +1,40 @@
+<section class="section" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="micro-label">{{hero.info}}</span>
+              <h2 class="section-heading" id="services-heading">{{hero.title}}</h2>
+            <p class="muted">{{hero.description}}</p>
+            </div>
+          </div>
+
+          <div class="services-grid" id="services-grid">
+            {% for s in services %}
+            <article class="service-card">
+              <div class="service-media">
+                <img
+                  src="{{s.image or metadata.image}}"
+                  alt="{{s.title}}"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <span class="micro-label">{{s.info}}</span>
+                <h2>{{s.title}}</h2>
+                <p>{{s.text}}</p>
+                <div class="service-footer-row">
+                  <a
+                    class="btn btn-primary btn-sm"
+                    href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}%0A------%0A{{metadata.url}}{{page.url}}%0ASaya ingin konsultasi mengenai {{s.title}} - {{s.info}}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {{s.button}}
+                  </a>
+                </div>
+              </div>
+            </article>{% endfor %}
+          </div>
+          
+        </div>
+</section>

@@ -1,0 +1,44 @@
+<section class="section" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="micro-label">{{hero.info}}</span>
+              <h2 class="section-heading" id="services-heading">{{hero.title}}</h2>
+            <p class="muted">{{hero.description}}</p>
+            </div>
+          </div>
+
+          <div class="products-grid" id="catalog-grid">
+            {% for s in collections.katalog %}
+            <article class="service-card">
+              <div class="service-media">
+                <a href="{{s.url}}"><img
+                  src="{{s.data.image or metadata.image}}"
+                  alt="{{s.data.title}}"
+                  loading="lazy"
+                /></a>
+              </div>
+              
+              <div class="product-body">
+                <div class="product-meta-line">
+                <span class="grade-label">{{s.data.brand}}</span>
+                  <span>{{s.data.info}}</span>
+                  </div>
+                <h2>{{s.data.title}}</h2>
+                <p>{{s.data.description}}</p>
+                <div class="product-actions">
+                  <a class="link-editorial" href="{{s.url}}">Detail Unit →</a>
+                  <a
+                    class="btn btn-primary btn-sm"
+                    href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}%0A------%0A{{metadata.url}}{{page.url}}%0ASaya ingin konsultasi mengenai {{s.title}} - {{s.info}}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Beli
+                  </a>
+                </div>
+              </div>
+            </article>{% endfor %}
+          </div>
+        </div>
+</section>

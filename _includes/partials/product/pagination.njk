@@ -1,0 +1,32 @@
+<nav class="post-nav" aria-label="Navigasi unit sebelumnya dan berikutnya">
+{%- set previousPost = collections.katalog | getPreviousCollectionItem %}
+{%- set nextPost = collections.katalog | getNextCollectionItem %}
+
+{%- if previousPost %}
+<a class="post-nav-card" id="pdp-prev-link" href="{{ previousPost.url }}">
+<span class="micro-label">← Unit Sebelumnya</span>
+<span class="post-nav-title" id="pdp-prev-title">{{ previousPost.data.title }}</span>
+<span class="post-nav-meta tnum" id="pdp-prev-meta">{{ previousPost.data.info }} · {{ previousPost.data.price }}</span>
+</a>
+{%- else %}
+<span class="post-nav-card is-disabled" aria-hidden="true">
+<span class="micro-label">← End</span>
+<span class="post-nav-title">Tidak ada unit sebelumnya</span>
+<span class="post-nav-meta tnum">Awal Page</span>
+</span>
+{%- endif %}
+
+{%- if nextPost %}
+<a class="post-nav-card is-next" id="pdp-next-link" href="{{ nextPost.url }}">
+<span class="micro-label">Unit Berikutnya →</span>
+<span class="post-nav-title" id="pdp-next-title">{{ nextPost.data.title }}</span>
+<span class="post-nav-meta tnum" id="pdp-next-meta">{{ nextPost.data.info }} · {{ nextPost.data.price }}</span>
+</a>
+{%- else %}
+<span class="post-nav-card is-next is-disabled" aria-hidden="true">
+<span class="micro-label">End →</span>
+<span class="post-nav-title">Tidak ada unit berikutnya</span>
+<span class="post-nav-meta tnum">Akhir Page</span>
+</span>
+{%- endif %}
+</nav>

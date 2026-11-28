@@ -1,0 +1,20 @@
+<section class="section editorial-panel reveal" aria-labelledby="trust-heading">
+        <div class="container trust-ledger-layout">
+          <div class="trust-ledger-sticky">
+            <span class="micro-label micro-label-gold">{{trust.info}}</span>
+            <h2 class="section-heading" id="trust-heading">{{trust.title}}</h2>
+            <p class="section-sub mt-18">{{trust.description}}</p>
+          </div>
+          <div class="trust-ledger-list">
+            {% for ta in trust.list %}
+            <article class="trust-ledger-row">
+              <span class="trust-ledger-num tnum">{{ta.no}}</span>
+              <div>
+                <h3>{{ta.info}}</h3>
+                <p>{{ta.text}}</p>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+</section>

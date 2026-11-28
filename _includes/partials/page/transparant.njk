@@ -1,0 +1,37 @@
+{% if show_transparansi %}<section class="section editorial-panel reveal" aria-labelledby="promise-heading">
+        <div class="container editorial-split">
+          <aside class="promise-box">
+            <span class="micro-label">{{metadata.transparansi.komitmen.info}}</span>
+            <h2 class="section-heading promise-heading-compact" id="promise-heading">{{metadata.transparansi.komitmen.title}}</h2>
+            <ul class="condition-list condition-list-flush">
+              {% for ts in metadata.transparansi.komitmen.list %}<li class="condition-row">
+                <span>{{ts.info}}</span>
+                <strong>{{ts.text}}</strong>
+              </li>{% endfor %}
+            </ul>
+          </aside>
+          <div>
+            <span class="micro-label">{{metadata.transparansi.info_data.info}}</span>
+            <h2 class="section-heading">{{metadata.transparansi.info_data.title}}</h2>
+            <p class="muted my-table-intro">{{metadata.transparansi.info_data.text}}</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{{metadata.transparansi.info_data.table.layanan}}</th>
+                    <th scope="col">{{metadata.transparansi.info_data.table.indikator}}</th>
+                    <th scope="col muted">{{metadata.transparansi.info_data.table.keterangan}}</th>
+                  </tr>
+                </thead>
+                <tbody class="tnum">
+                  {% for tt in metadata.transparansi.info_data.list %}<tr>
+                    <th scope="row">{{tt.layanan}}</th>
+                    <td>{{tt.indikator}}</td>
+                    <td>{{tt.keterangan}}</td>
+                  </tr>{% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+</section>{% endif %}

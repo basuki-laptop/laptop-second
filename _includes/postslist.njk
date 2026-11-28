@@ -1,0 +1,36 @@
+<div class="services-grid" id="services-grid">
+  {%- for post in postslist | reverse %}
+  <article class="service-card">
+    <div class="service-media">
+      <img
+        src="{{ post.data.image or metadata.image }}"
+        alt="{{ post.data.title }}"
+        loading="lazy"
+      />
+    </div>
+    <div class="service-body">
+      <div class="product-meta-line">
+                  <span>{{post.data.brand}}</span>
+                  <span class="grade-label">{{post.data.info}}</span>
+                </div>
+      <h2>{{ post.data.title }}</h2>
+      <p>{{ post.data.description }}</p>
+      <div class="service-footer-row">
+        <a
+          href="{{ post.url }}"
+        >
+          Detail Unit →
+        </a>
+        <a
+          class="btn btn-primary btn-sm"
+          href="https://wa.me/{{ metadata.wa.no }}?text={{ metadata.wa.info }}%0A{{ metadata.wa.welcome }}%0A------%0A{{ metadata.url }}{{ post.url }}%0ASaya ingin konsultasi mengenai {{ post.data.title }} - {{ post.data.info }}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Chat WA
+        </a>
+      </div>
+    </div>
+  </article>
+  {%- endfor %}
+</div>

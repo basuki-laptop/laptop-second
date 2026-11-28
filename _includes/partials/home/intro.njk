@@ -1,0 +1,27 @@
+<section class="section reveal" aria-labelledby="collection-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="micro-label">{{intro.info}}</span>
+              <h2 class="section-heading" id="collection-heading">{{intro.title}}</h2>
+            </div>
+            <p class="section-sub">{{intro.text}}</p>
+          </div>
+          <div class="bento-grid">
+            {% for c in intro.list %}
+            <div class="bento-card bento-{{c.class}}">
+              <img
+                src="{{c.image}}"
+                alt="{{c.title}}"
+                loading="lazy"
+              />
+              <div class="bento-content">
+                <span class="micro-label">{{c.info}}</span>
+                <h3>{{c.title}}</h3>
+                <p>{{c.description}}</p>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+</section>

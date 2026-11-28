@@ -1,0 +1,33 @@
+{% set first = gallery | first %}
+{% if first %}
+<div>
+  <figure class="gallery-main">
+    <img
+      id="gallery-main-img"
+      src="{{ first.image }}"
+      alt="{{ first.alt }}"
+    />
+    <figcaption id="gallery-caption">
+      {{ first.alt }} — {{ title }} #{{ serial }}
+    </figcaption>
+  </figure>
+  <div class="gallery-thumbs" id="gallery-thumbs">
+    {% for item in gallery %}
+    <button
+      class="thumb-btn {% if loop.first %}is-active{% endif %}"
+      type="button"
+      aria-label="Tampilkan foto {{ item.alt }}"
+      data-gallery-src="{{ item.image }}"
+      data-gallery-alt="{{ item.alt }}"
+      data-gallery-caption="{{ item.alt }} — {{ title }} #{{ serial }}"
+    >
+      <img
+        src="{{ item.image }}"
+        alt="Thumbnail {{ item.alt }}"
+        referrerpolicy="no-referrer"
+      />
+    </button>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

@@ -1,0 +1,27 @@
+<meta charset="utf-8">
+<meta name="google-site-verification" content="ywOKsP1l_qFkotw44Kd_lTR4RfTInbaKZrAnihN8oS4" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ title or metadata.title }}</title>
+<meta name="description" content="{{ description or metadata.description }}">
+<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
+<link rel="canonical" href="{{ metadata.url }}{{ page.url }}">
+{% if metadata.favicon %}
+<link rel="icon" type="image/x-icon" href="{{ metadata.favicon }}">
+<link rel="apple-touch-icon" href="{{ metadata.favicon }}">
+{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ metadata.title }}">
+<meta property="og:title" content="{{ title or metadata.title }}">
+<meta property="og:description" content="{{ description or metadata.description }}">
+<meta property="og:url" content="{{ metadata.url }}{{ page.url }}">
+{% if image or metadata.image %}
+<meta property="og:image" content="{{ metadata.url }}{{ image or metadata.image }}">
+{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title or metadata.title }}">
+<meta name="twitter:description" content="{{ description or metadata.description }}">
+<meta name="twitter:url" content="{{ metadata.url }}{{ page.url }}">
+{% if image or metadata.image %}
+<meta name="twitter:image" content="{{ metadata.url }}{{ image or metadata.image }}">
+{% endif %}
+<link rel="stylesheet" href="/css/style.css" />

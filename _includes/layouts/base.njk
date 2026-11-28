@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ metadata.language }}">
+<head>
+{% include "partials/seo.njk" %}
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+{% include "partials/nav.njk" %}
+<main id="main-content">
+{{ content | safe }}
+</main>
+{% include "partials/footer.njk" %}
+<script src="/js/main.js" defer></script>
+</body>
+</html>

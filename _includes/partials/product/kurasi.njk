@@ -1,0 +1,23 @@
+<div class="pdp-article-section reveal" aria-labelledby="article-heading">
+          <div class="pdp-article-grid">
+            <aside class="pdp-article-aside">
+              <span class="micro-label">{{metadata.kurasi.info}}</span>
+              <h2 class="section-heading article-heading-compact" id="article-heading">
+                {{metadata.kurasi.title}}
+              </h2>
+              <p class="muted mt-16">
+                {{metadata.kurasi.description}}
+              </p>
+            </aside>
+            <div class="pdp-article-body">
+              <p>
+                {{metadata.kurasi.text}}
+              </p>
+              <blockquote class="pdp-article-quote">
+                “{{metadata.kurasi.blockquote}}”
+              </blockquote>
+              {% for h in metadata.kurasi.list %}<h3>{{h.title}}</h3>
+              <p>{{h.text}}</p>{% endfor %}
+            </div>
+          </div>
+</div>

@@ -1,0 +1,72 @@
+<section class="section reveal surf" aria-labelledby="featured-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="micro-label">{{produk.info}}</span>
+              <h2 class="section-heading" id="featured-heading">{{produk.title}}</h2>
+            </div>
+            <a class="btn btn-outline" href="/produk/">{{produk.button}}</a>
+          </div>
+
+          <div class="products-grid">
+            {% for post in collections.katalog | reverse | limit(6) %}
+            <article class="product-card">
+              <div class="product-media">
+                <a href="{{post.url}}"><img
+                  src="{{post.data.image or metadata.image}}"
+                  alt="{{post.data.title}}"
+                  loading="lazy"
+                /></a>
+              </div>
+              <div class="product-body">
+                <div class="product-meta-line">
+                  <span>{{post.data.brand}}</span>
+                  <span class="grade-label">Grade {{post.data.grade}}</span>
+                </div>
+                <h3 class="product-title">{{post.data.title}}</h3>
+                <p class="product-spec tnum">{{post.data.info}}</p>
+                <div class="product-actions">
+                  <a class="link-editorial" href="{{post.url}}">Detail Unit →</a>
+                  <a
+                    class="btn btn-primary btn-sm"
+                    href="https://wa.me/{{metadata.wa.no}}?text={{metadata.wa.info}}%0A{{metadata.wa.welcome}}
+%0A------%0A
+{{metadata.wa.beli}}%0A {{post.data.title}} {{post.data.info}}%0A
+{{post.data.price}}%0A
+Link URL%3A {{metadata.url}}{{post.url}}
+%0A------%0A
+Metode Pembayaran Kami Via
+%0A------%0A
+{% for a in metadata.wa.pembayaran %}
+{{a.title}}%0A
+{{a.text}}%0A
+{{a.info}}%0A
+{% endfor %}
+{{metadata.wa.closing}}%0A
+%0A------%0A
+Data Pembeli
+%0A------%0A
+Nama %0A
+Alamat%3A %0A
+Kota %3A %0A
+Phone %3A %0A
+Email %3A
+%0A------%0A
+Konfirmasi Pembayaran
+%0A------%0A
+Bank %3A %0A
+Jumlah %3A %0A
+Waktu %3A %0A
+Account Pengirim %3A %0A
+"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Beli
+                  </a>
+                </div>
+              </div>
+            </article>{% endfor %}
+          </div>
+        </div>
+</section>

@@ -1,0 +1,19 @@
+<section class="section reveal" aria-labelledby="steps-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="micro-label">{{step.info}}</span>
+              <h2 class="section-heading" id="steps-heading">{{step.title}}</h2>
+            </div>
+            <a class="btn btn-outline" href="{{step.url}}">{{step.button}}</a>
+          </div>
+
+          <div class="steps-grid">
+            {% for ap in step.list %}<article class="step-card">
+              <div class="step-number tnum">{{ap.no}}</div>
+              <h3>{{ap.title}}</h3>
+              <p>{{ap.text}}</p>
+            </article>{% endfor %}
+          </div>
+        </div>
+      </section>
