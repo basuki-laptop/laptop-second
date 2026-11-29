@@ -3,7 +3,7 @@ backend:
   name: git-gateway
   branch: main
   #name: github
-  repo: basuki-laptop/laptop-second
+  #repo: basuki-laptop/laptop-second
   #branch: main
 
 media_folder: "public/img"
