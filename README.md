@@ -4,7 +4,7 @@ A project by axcora technology https://www.axcora.com
 
 Themes Stack https://www.hockeycomputindo.com
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/4042c236-d336-401c-9d9e-f2bf18613ab7/deploy-status)](https://app.netlify.com/projects/laptop-second/deploys)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/c5389dfe-cbf9-4f8c-bf05-4a6a9d71328b/deploy-status)](https://app.netlify.com/projects/laptop-second/deploys)
 
 [Eleventy](https://img.shields.io/badge/Eleventy-11ty-black?style=flat-square)
 [Decap CMS](https://img.shields.io/badge/CMS-Decap-FF0080?style=flat-square)
