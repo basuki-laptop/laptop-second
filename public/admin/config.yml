@@ -1,8 +1,8 @@
 #local_backend: true
 backend:
-  name: git-gateway
+  #name: git-gateway
   #branch: main
-  #name: github
+  name: github
   repo: basuki-laptop/laptop-second
   branch: main
 
