@@ -2,7 +2,7 @@ import { IdAttributePlugin, InputPathToUrlTransformPlugin, HtmlBasePlugin } from
 import { feedPlugin } from "@11ty/eleventy-plugin-rss";
 import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
-import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+// import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
 import pluginFilters from "./_config/filters.js";
 import metadata from "./_data/metadata.json" with { type: "json" };
@@ -69,20 +69,19 @@ export default async function(eleventyConfig) {
 		}
 	});
 
-	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
-		formats: ["avif", "webp", "auto"],
-		failOnError: false,
-		htmlOptions: {
-			imgAttributes: {
-				loading: "lazy",
-				decoding: "async",
-			}
-		},
-
-		sharpOptions: {
-			animated: true,
-		},
-	});
+//	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+//		formats: ["avif", "webp", "auto"],
+//		failOnError: false,
+//		htmlOptions: {
+//			imgAttributes: {
+//				loading: "lazy",
+//				decoding: "async",
+//			}
+//		},
+//		sharpOptions: {
+//			animated: true,
+//		},
+//	});
 
 	eleventyConfig.addPlugin(pluginFilters);
 	eleventyConfig.addPlugin(IdAttributePlugin, {
