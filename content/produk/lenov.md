@@ -1,64 +1,67 @@
 ---
-title: Lenov Carbon Gen 11
-description: "ThinkPad X1 Carbon Gen 11 second, laptop bisnis ringan dan kencang, kondisi pilihan siap pakai. Cocok buat kerja, meeting, dan WFH. Stok terbatas, langsung order."
-date: 2018-05-01
-price: "Rp.11.450.000"
+title: "Lenovo idea G40 "
+description: >+
+  lenovo laptop yang terkenal bandel, ready Second Lenovo Core i3 gen 5U hemat
+  energy 
+
+  ready dengan dual storage , SSD dan HDD
+   
+date: 2026-11-30
+price: Rp.2.350.000
 serial: LS-2604-X1G11
 image: /img/lenovo-4.webp
 brand: Lenovo
-info: i7 · 16GB · 512GB
-grade: A
+info: Core i3 gen5 . 6Gb . 128gb/500gb
+grade: B
 gallery:
   - image: /img/lenovo-1.webp
     alt: "Foto unit asli #LS-2604-MBP14 — Tampak depan sasis Space Gray Grade A"
   - image: /img/lenovo-2.webp
-    alt: "Detail panel Liquid Retina XDR 120Hz tanpa dead pixel atau bekas tekanan tombol"
+    alt: Detail panel Liquid Retina XDR 120Hz tanpa dead pixel atau bekas tekanan
+      tombol
   - image: /img/lenovo-3.webp
-    alt: "Inspeksi engsel, port MagSafe 3, HDMI, dan sisi sasis aluminium mulus 98%"
+    alt: Inspeksi engsel, port MagSafe 3, HDMI, dan sisi sasis aluminium mulus 98%
   - image: /img/lenovo-4.webp
-    alt: "Repaste & Bersih Keyboard Ultrasonik"
+    alt: Repaste & Bersih Keyboard Ultrasonik
   - image: /img/lenovo-5.webp
-    alt: "Repaste & Bersih Keyboard Ultrasonik"
+    alt: Repaste & Bersih Keyboard Ultrasonik
   - image: /img/lenovo-6.webp
-    alt: "Repaste & Bersih Keyboard Ultrasonik"
+    alt: Repaste & Bersih Keyboard Ultrasonik
   - image: /img/lenovo-7.webp
-    alt: "Repaste & Bersih Keyboard Ultrasonik"
-
-kondisi: 
-  cta: 
+    alt: Repaste & Bersih Keyboard Ultrasonik
+kondisi:
+  cta:
     wa: beli via whastapp
     video_call: Jadwalkan Live Video Call
-  list: 
-  - title: Bodi
-    text: "97% (Serat karbon matte terawat)"
-  - title: Baterai
-    text: "92% / 148 Cycle Count"
-  - title: SSD
-    text: "99% / 512GB PCIe Gen4"
-  - title: "Perawatan LAB"
-    text: "Repaste PTM7950 & Kalibrasi Engsel"
-  - title: Garansi
-    text: "1 Minggu Full"
-  - title: Kelengkapan
-    text: "Unit, Charger USB-C 65W Original & Kartu QC"
-
-spesifikasi:
-  list: 
-    - title: Prosesor
-      text: "Intel Core i7-1355U (10-Core, 12-Thread, hingga 5.0 GHz)"
-    - title: Memori
-      text: "16GB LPDDR5-6400 Dual Channel"
-    - title: Penyimpanan
-      text: "512GB PCIe Gen4 NVMe SSD (SMART Health 99%)"
-    - title: Layar
-      text: '14" WUXGA 1920 × 1200 IPS Anti-Glare 400 nits'
+  list:
+    - title: Bodi
+      text: 97% (Serat karbon matte terawat)
     - title: Baterai
-      text: "57Wh Li-Po · Kesehatan 92% · 148 Cycle Count"
+      text: 92% / 148 Cycle Count
+    - title: SSD
+      text: 99% / 512GB PCIe Gen4
+    - title: Perawatan LAB
+      text: Repaste PTM7950 & Kalibrasi Engsel
+    - title: Garansi
+      text: 1 Minggu Full
+    - title: Kelengkapan
+      text: Unit, Charger USB-C 65W Original & Kartu QC
+spesifikasi:
+  list:
+    - title: Processor
+      text: Intel Core i3-5005U (2-Core, 4-Thread, hingga 2.0 GHz)
+    - title: Memori
+      text: 6G 2gb+4gb Dual Channel ddr3L
+    - title: Penyimpanan
+      text: 128GB SSD (SMART Health 99%) plus 500GB HDD health 99%
+    - title: Layar
+      text: 14" WUXGA 1920 × 1200 IPS Anti-Glare 250 nits
+    - title: Baterai
+      text: 40Wh Li-Po · Kesehatan 50% · 148 Cycle Count
     - title: Konektivitas
-      text: "2× Thunderbolt 4, 2× USB-A 3.2, HDMI 2.1, Audio Combo"
+      text: 2× Thunderbolt 4, 2× USB-A 3.2, HDMI 2.1, Audio Combo
     - title: Sistem Operasi
-      text: "Windows 11 Pro Original berlisensi OEM"
-
+      text: Windows 11 Pro Original berlisensi OEM
 tags:
   - ThinkPad X1 Carbon Gen 11
   - ThinkPad X1 Carbon Second
@@ -66,7 +69,6 @@ tags:
   - Laptop Bisnis Second
   - Jual ThinkPad
   - Lenovo Second
-
 ---
 ### ThinkPad X1 Carbon Gen 11 Second: Laptop Bisnis Rasa Baru
 
