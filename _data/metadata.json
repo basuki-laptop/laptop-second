@@ -4,30 +4,30 @@
   "language": "id",
   "locale": "id_ID",
   "image": "/img/promo-card.avif",
-  "favicon": "/img/favicon.ico",
   "description": "Pusat nya laptop bekas second terbaik dengan mutu kualtias yang terbaik, second rasa baru hanya di laptop-second.com",
+  "favicon": "/img/favicon.ico",
   "wa": {
-    "no": "6281957028868",
-    "info": "https://laptop-second.com",
-    "welcome": "Hi, Selamat Datang di laptop-second.com",
-    "pelanggan": "Chat dari pelanggan",
     "beli": "Saya mau beli",
-    "minat": "Saya tertarik",
-    "cek": "Bisakah kita lakukan video call untuk cek unit.",
-    "button": "Saya mau konsultasi mengenai laptop",
-    "closing": "Setelah admin kami cek transaksi sudah berhasil, unit akan kami kirimkan beserta no resi ekspedisi",
     "pembayaran": [
-      { 
+      {
         "title": "BCA BANK",
-        "text": "0187327013", 
+        "text": "0187327013",
         "info": "Atas Nama Basuki"
       },
-      { 
+      {
         "title": "Mandiri BANK",
-        "text": "1410011723950", 
+        "text": "1410011723950",
         "info": "Atas Nama Basuki"
       }
-    ]
+    ],
+    "no": "6281957028868",
+    "welcome": "Hi, Selamat Datang di laptop-second.com",
+    "minat": "Saya tertarik",
+    "cek": "Bisakah kita lakukan video call untuk cek unit.",
+    "info": "https://laptop-second.com",
+    "pelanggan": "Chat dari pelanggan",
+    "button": "Saya mau konsultasi mengenai laptop",
+    "closing": "Setelah admin kami cek transaksi sudah berhasil, unit akan kami kirimkan beserta no resi ekspedisi"
   },
   "navbar": {
     "title": "Laptop Second",
@@ -98,13 +98,7 @@
       "title": "Showroom Surabaya",
       "list": [
         {
-          "text": "Jl. Raya Darmo Permai Selatan No. 48"
-        },
-        {
           "text": "Surabaya 60226"
-        },
-        {
-          "text": "WhatsApp: +62 812-3456-7890"
         },
         {
           "text": "Email: laptop-second@gmail.com"
@@ -121,10 +115,10 @@
   },
   "kurasi": {
     "info": "Catatan Kurasi Laboratorium",
-    "title": "Mengapa unit flagship second jauh lebih masuk akal di tahun 2027.",
+    "title": "Mengapa unit second jauh lebih masuk akal di tahun 2027.",
     "description": "Ditulis oleh tim inspeksi perangkat keras LAPTOP SECOND Surabaya · Waktu baca 3 menit.",
     "text": "Di rentang harga belasan juta, pembeli sering dihadapkan pada dilema: membeli laptop konsumen baru dengan bodi plastik dan panel standar, atau memilih perangkat flagship terkurasi yang dibangun untuk daya tahan kelas studio. Ketika sasis aluminium CNC, layar terkalibrasi pabrik, dan arsitektur pendinginan senyap sudah teruji di kelas profesional, usia pakai efektifnya tetap relevan lima hingga tujuh tahun ke depan.",
-    "blockquote": "Sebuah laptop bekas bukan ditentukan oleh tanggal rilisnya, melainkan oleh seberapa disiplin ia dirawat secara termal, elektrikal, dan kosmetik.",
+    "blockquote": "Sebuah laptop bekas bukan ditentukan oleh tanggal rilisnya, melainkan oleh seberapa disiplin ia dirawat secara termal, elektrikal, dan estetiknya.",
     "list": [
       {
         "title": "01. Kondisi Termal & Akustik Ruang Kerja",
