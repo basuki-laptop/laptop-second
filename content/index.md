@@ -6,14 +6,13 @@ description: Beli laptop bekas rasa baru di Laptop Second Indoensia dan
   asuransi penuh ke seluruh Indonesia.
 image: /img/lenovo-1.webp
 hero:
-  info: Pusat Laptop Bekas Terbaik
+  info: Pusat Laptop Bekas Aman Terkurasi
   title:
     line1: Second,
     line2: tapi
-    line3: terasa baru.
-  text: Setiap unit melewati uji coba dan test secara detil dan persisi , repaste
-    termal, dan dokumentasi foto asli dengan nomor seri tercatat. Bergarnasi
-    dari kami, dikirim berasuransi ke seluruh Indonesia.
+    line3: Berkualitas.
+  text: "Setiap unit melewati uji coba dan test secara detil dan persisi , repaste
+    termal, dan dokumentasi foto asli dengan nomor seri tercatat. "
   button:
     cta1:
       text: Jelajahi Katalog
